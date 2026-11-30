@@ -2,9 +2,16 @@
   "schema_version": 1,
   "client": "heimdall",
   "github": "0xPolygon/heimdall-v2",
-  "fetched_at": "2026-11-26T16:48:31Z",
+  "fetched_at": "2026-11-30T19:01:35Z",
   "ignored_tag_count": 0,
   "releases": [
+    {
+      "tag": "v0.14.2",
+      "name": "v0.14.2",
+      "published_at": "2026-11-27T04:24:20Z",
+      "prerelease": false,
+      "url": "https://github.com/0xPolygon/heimdall-v2/releases/tag/v0.14.2"
+    },
     {
       "tag": "v0.14.2-beta",
       "name": "v0.14.2-beta",
