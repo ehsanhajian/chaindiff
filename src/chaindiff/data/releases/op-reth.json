@@ -2,9 +2,16 @@
   "schema_version": 1,
   "client": "op-reth",
   "github": "ethereum-optimism/optimism",
-  "fetched_at": "2026-11-30T19:01:35Z",
-  "ignored_tag_count": 2408,
+  "fetched_at": "2026-12-04T06:41:46Z",
+  "ignored_tag_count": 2420,
   "releases": [
+    {
+      "tag": "op-reth/v2.11.0",
+      "name": "op-reth v2.11.0",
+      "published_at": "2026-12-01T14:24:37Z",
+      "prerelease": false,
+      "url": "https://github.com/ethereum-optimism/optimism/releases/tag/op-reth/v2.11.0"
+    },
     {
       "tag": "op-reth/v2.10.0",
       "name": "op-reth v2.10.0",

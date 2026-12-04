@@ -2,9 +2,16 @@
   "schema_version": 1,
   "client": "lighthouse",
   "github": "sigp/lighthouse",
-  "fetched_at": "2026-11-30T19:01:35Z",
+  "fetched_at": "2026-12-04T06:41:46Z",
   "ignored_tag_count": 0,
   "releases": [
+    {
+      "tag": "v8.4.0-rc.1",
+      "name": "Glorzo",
+      "published_at": "2026-12-02T11:35:04Z",
+      "prerelease": true,
+      "url": "https://github.com/sigp/lighthouse/releases/tag/v8.4.0-rc.1"
+    },
     {
       "tag": "v8.4.0-rc.0",
       "name": "Abandoned Jerrys",
