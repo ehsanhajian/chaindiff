@@ -2,9 +2,16 @@
   "schema_version": 1,
   "client": "linea-besu",
   "github": "LFDT-Lineth/lineth-monorepo",
-  "fetched_at": "2026-11-30T19:01:35Z",
-  "ignored_tag_count": 328,
+  "fetched_at": "2026-12-04T06:41:46Z",
+  "ignored_tag_count": 336,
   "releases": [
+    {
+      "tag": "releases/linea-besu-package/v3.0.0",
+      "name": "Linea Besu v3.0.0",
+      "published_at": "2026-12-02T07:36:20Z",
+      "prerelease": true,
+      "url": "https://github.com/LFDT-Lineth/lineth-monorepo/releases/tag/releases/linea-besu-package/v3.0.0"
+    },
     {
       "tag": "releases/linea-besu-package/v2.4.0",
       "name": "Linea Besu v2.4.0",

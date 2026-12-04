@@ -2,7 +2,7 @@
   "schema_version": 1,
   "client": "bsc",
   "github": "bnb-chain/bsc",
-  "fetched_at": "2026-11-30T19:01:35Z",
+  "fetched_at": "2026-12-04T06:41:46Z",
   "ignored_tag_count": 3,
   "releases": [
     {
@@ -11,6 +11,13 @@
       "published_at": "2026-11-03T02:12:36Z",
       "prerelease": false,
       "url": "https://github.com/bnb-chain/bsc/releases/tag/v1.8.2"
+    },
+    {
+      "tag": "v1.8.2-hotfix",
+      "name": "v1.8.2-hotfix",
+      "published_at": "2026-12-03T02:42:07Z",
+      "prerelease": true,
+      "url": "https://github.com/bnb-chain/bsc/releases/tag/v1.8.2-hotfix"
     },
     {
       "tag": "v1.8.1",

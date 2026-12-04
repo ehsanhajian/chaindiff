@@ -2,9 +2,16 @@
   "schema_version": 1,
   "client": "geth",
   "github": "ethereum/go-ethereum",
-  "fetched_at": "2026-11-30T19:01:35Z",
+  "fetched_at": "2026-12-04T06:41:46Z",
   "ignored_tag_count": 0,
   "releases": [
+    {
+      "tag": "v1.17.11",
+      "name": "Small Power Core (v1.17.11)",
+      "published_at": "2026-12-03T04:15:36Z",
+      "prerelease": false,
+      "url": "https://github.com/ethereum/go-ethereum/releases/tag/v1.17.11"
+    },
     {
       "tag": "v1.17.10",
       "name": "Soil Reducer (v1.17.10)",

@@ -2,9 +2,16 @@
   "schema_version": 1,
   "client": "maru",
   "github": "LFDT-Lineth/lineth-monorepo",
-  "fetched_at": "2026-11-30T19:01:35Z",
-  "ignored_tag_count": 337,
+  "fetched_at": "2026-12-04T06:41:46Z",
+  "ignored_tag_count": 345,
   "releases": [
+    {
+      "tag": "releases/maru/v2.0.0",
+      "name": "Maru v2.0.0",
+      "published_at": "2026-12-02T07:36:06Z",
+      "prerelease": true,
+      "url": "https://github.com/LFDT-Lineth/lineth-monorepo/releases/tag/releases/maru/v2.0.0"
+    },
     {
       "tag": "releases/maru/v1.6.0",
       "name": "Maru v1.6.0",

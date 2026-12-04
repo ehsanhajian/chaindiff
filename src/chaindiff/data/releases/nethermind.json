@@ -2,9 +2,16 @@
   "schema_version": 1,
   "client": "nethermind",
   "github": "NethermindEth/nethermind",
-  "fetched_at": "2026-11-30T19:01:35Z",
+  "fetched_at": "2026-12-04T06:41:46Z",
   "ignored_tag_count": 44,
   "releases": [
+    {
+      "tag": "2.3.0",
+      "name": "v2.3.0",
+      "published_at": "2026-12-02T15:21:33Z",
+      "prerelease": false,
+      "url": "https://github.com/NethermindEth/nethermind/releases/tag/2.3.0"
+    },
     {
       "tag": "2.3.0-rc",
       "name": "v2.3.0-rc",
