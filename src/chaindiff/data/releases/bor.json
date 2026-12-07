@@ -2,9 +2,16 @@
   "schema_version": 1,
   "client": "bor",
   "github": "0xPolygon/bor",
-  "fetched_at": "2026-12-04T06:41:46Z",
+  "fetched_at": "2026-12-07T19:06:37Z",
   "ignored_tag_count": 4,
   "releases": [
+    {
+      "tag": "v2.13.0",
+      "name": "v2.13.0",
+      "published_at": "2026-12-07T16:26:09Z",
+      "prerelease": false,
+      "url": "https://github.com/0xPolygon/bor/releases/tag/v2.13.0"
+    },
     {
       "tag": "v2.13.0-beta5",
       "name": "v2.13.0-beta5",
