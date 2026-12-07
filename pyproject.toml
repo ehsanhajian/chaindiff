@@ -1,6 +1,6 @@
 [project]
 name = "chaindiff"
-version = "0.3.16"
+version = "0.3.17"
 description = "Decide whether a node client upgrade is safe."
 readme = "README.md"
 license = "MIT"

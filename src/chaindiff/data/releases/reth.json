@@ -2,9 +2,16 @@
   "schema_version": 1,
   "client": "reth",
   "github": "paradigmxyz/reth",
-  "fetched_at": "2026-12-04T06:41:46Z",
+  "fetched_at": "2026-12-07T19:06:37Z",
   "ignored_tag_count": 0,
   "releases": [
+    {
+      "tag": "v2.12.0",
+      "name": "Reth v2.12.0",
+      "published_at": "2026-12-07T15:18:51Z",
+      "prerelease": false,
+      "url": "https://github.com/paradigmxyz/reth/releases/tag/v2.12.0"
+    },
     {
       "tag": "v2.11.0",
       "name": "Reth v2.11.0",
