@@ -2,9 +2,16 @@
   "schema_version": 1,
   "client": "nimbus",
   "github": "status-im/nimbus-eth2",
-  "fetched_at": "2026-12-07T19:06:37Z",
+  "fetched_at": "2026-12-10T22:30:22Z",
   "ignored_tag_count": 2,
   "releases": [
+    {
+      "tag": "v26.12.0",
+      "name": "v26.12.0",
+      "published_at": "2026-12-09T17:33:32Z",
+      "prerelease": false,
+      "url": "https://github.com/status-im/nimbus-eth2/releases/tag/v26.12.0"
+    },
     {
       "tag": "v26.11.2",
       "name": "v26.11.2",
