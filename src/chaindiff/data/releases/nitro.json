@@ -2,9 +2,16 @@
   "schema_version": 1,
   "client": "nitro",
   "github": "OffchainLabs/nitro",
-  "fetched_at": "2026-12-07T19:06:37Z",
+  "fetched_at": "2026-12-10T22:30:22Z",
   "ignored_tag_count": 53,
   "releases": [
+    {
+      "tag": "v3.13.0",
+      "name": "Arbitrum Nitro v3.13.0",
+      "published_at": "2026-12-08T18:22:58Z",
+      "prerelease": false,
+      "url": "https://github.com/OffchainLabs/nitro/releases/tag/v3.13.0"
+    },
     {
       "tag": "v3.12.4",
       "name": "Arbitrum Nitro v3.12.4",
