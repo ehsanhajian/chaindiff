@@ -2,9 +2,16 @@
   "schema_version": 1,
   "client": "lighthouse",
   "github": "sigp/lighthouse",
-  "fetched_at": "2026-12-10T22:30:22Z",
+  "fetched_at": "2026-12-15T01:26:57Z",
   "ignored_tag_count": 0,
   "releases": [
+    {
+      "tag": "v8.4.0-rc.2",
+      "name": "Snuffles",
+      "published_at": "2026-12-11T11:40:18Z",
+      "prerelease": true,
+      "url": "https://github.com/sigp/lighthouse/releases/tag/v8.4.0-rc.2"
+    },
     {
       "tag": "v8.4.0-rc.1",
       "name": "Glorzo",
