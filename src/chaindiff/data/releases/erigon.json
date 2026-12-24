@@ -2,9 +2,16 @@
   "schema_version": 1,
   "client": "erigon",
   "github": "erigontech/erigon",
-  "fetched_at": "2026-12-21T15:00:14Z",
+  "fetched_at": "2026-12-24T13:43:55Z",
   "ignored_tag_count": 107,
   "releases": [
+    {
+      "tag": "v3.9.0",
+      "name": "v3.9.0",
+      "published_at": "2026-12-23T11:23:23Z",
+      "prerelease": false,
+      "url": "https://github.com/erigontech/erigon/releases/tag/v3.9.0"
+    },
     {
       "tag": "v3.8.3",
       "name": "v3.8.3",

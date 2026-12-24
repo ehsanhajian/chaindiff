@@ -2,9 +2,23 @@
   "schema_version": 1,
   "client": "bor",
   "github": "0xPolygon/bor",
-  "fetched_at": "2026-12-21T15:00:14Z",
+  "fetched_at": "2026-12-24T13:43:55Z",
   "ignored_tag_count": 4,
   "releases": [
+    {
+      "tag": "v2.13.2",
+      "name": "v2.13.2",
+      "published_at": "2026-12-22T20:29:56Z",
+      "prerelease": false,
+      "url": "https://github.com/0xPolygon/bor/releases/tag/v2.13.2"
+    },
+    {
+      "tag": "v2.13.2-beta",
+      "name": "v2.13.2-beta",
+      "published_at": "2026-12-21T16:44:54Z",
+      "prerelease": true,
+      "url": "https://github.com/0xPolygon/bor/releases/tag/v2.13.2-beta"
+    },
     {
       "tag": "v2.13.1",
       "name": "v2.13.1",
