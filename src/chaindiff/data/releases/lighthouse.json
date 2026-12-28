@@ -2,9 +2,16 @@
   "schema_version": 1,
   "client": "lighthouse",
   "github": "sigp/lighthouse",
-  "fetched_at": "2026-12-24T13:43:55Z",
+  "fetched_at": "2026-12-28T16:27:51Z",
   "ignored_tag_count": 0,
   "releases": [
+    {
+      "tag": "v9.0.0",
+      "name": "Earl of Earth",
+      "published_at": "2026-12-25T04:47:57Z",
+      "prerelease": false,
+      "url": "https://github.com/sigp/lighthouse/releases/tag/v9.0.0"
+    },
     {
       "tag": "v8.4.0-rc.2",
       "name": "Snuffles",
