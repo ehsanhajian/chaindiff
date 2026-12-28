@@ -2,9 +2,16 @@
   "schema_version": 1,
   "client": "juno",
   "github": "NethermindEth/juno",
-  "fetched_at": "2026-12-24T13:43:55Z",
+  "fetched_at": "2026-12-28T16:27:51Z",
   "ignored_tag_count": 0,
   "releases": [
+    {
+      "tag": "v0.17.2",
+      "name": "v0.17.2",
+      "published_at": "2026-12-24T14:43:10Z",
+      "prerelease": false,
+      "url": "https://github.com/NethermindEth/juno/releases/tag/v0.17.2"
+    },
     {
       "tag": "v0.17.1",
       "name": "v0.17.1",
