@@ -2,9 +2,16 @@
   "schema_version": 1,
   "client": "prysm",
   "github": "OffchainLabs/prysm",
-  "fetched_at": "2026-12-28T16:27:51Z",
+  "fetched_at": "2026-12-31T14:24:05Z",
   "ignored_tag_count": 1,
   "releases": [
+    {
+      "tag": "v7.5.0",
+      "name": "v7.5.0",
+      "published_at": "2026-12-29T02:41:24Z",
+      "prerelease": false,
+      "url": "https://github.com/OffchainLabs/prysm/releases/tag/v7.5.0"
+    },
     {
       "tag": "v7.4.1-rc.0",
       "name": "v7.4.1-rc.0",
